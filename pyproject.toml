@@ -1,0 +1,41 @@
+[project]
+name = "local-ai-assistant"
+version = "0.1.0"
+description = "Privacy-first local AI assistant using Ollama, FastAPI, and structured JSON outputs."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Your Name" }
+]
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "ollama",
+    "numpy",
+    "pandas",
+    "tqdm",
+    "python-dotenv",
+    "sqlalchemy",
+    "psycopg2-binary"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "black",
+    "ruff",
+    "pytest"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "B"]
+ignore = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
